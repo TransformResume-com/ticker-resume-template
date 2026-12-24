@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in finance, banking and markets. Dates, grades and figures sit right-aligned on a clean grid, education comes first, and a By the numbers strip shows the facts that matter at a glance. Section titles are in small capitals under a double rule, in charcoal with one raspberry accent. Hide the photo and the header closes up on its own. Easy for applicant tracking systems and clear in black and white.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in finance, banking and markets.
+
+## Keywords
+
+Ticker resume template, Ticker resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
